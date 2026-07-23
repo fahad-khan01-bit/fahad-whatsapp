@@ -1,0 +1,8 @@
+my-whatsapp-bot/
+├── package.json
+├── server.js          (backend + WhatsApp bot)
+├── public/
+│   ├── index.html     (pairing page)
+│   ├── style.css
+│   └── script.js
+└── sessions/          (created automatically)
